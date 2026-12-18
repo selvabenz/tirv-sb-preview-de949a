@@ -1,0 +1,41 @@
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--mut:#6b6a66;--line:#e2dfd7;--acc:#8a3b12;--card:#fff;--mark:#f3e3c7;--sel:#fff3d6;
+ --sn:#1f6f5c;--tn:#3d5a99;--tc:#8a4b9a;--esv:#8a3b12;--xr:#666;--irv:#444}
+@media (prefers-color-scheme:dark){:root{--bg:#171716;--fg:#e9e6df;--mut:#a09d95;--line:#33322f;--acc:#e0a070;--card:#1f1f1d;
+ --mark:#4a3b22;--sel:#3a3222;--sn:#6fc3ad;--tn:#8fa8e0;--tc:#c99ad6;--esv:#e0a070;--xr:#aaa;--irv:#bbb}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.75 "Noto Sans Tamil","Nirmala UI","Latha","Vijaya",system-ui,sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+#draft{background:#7a1f1f;color:#fff;font-size:13px;line-height:1.4;padding:5px 12px;text-align:center}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 12px;display:flex;gap:8px;
+ flex-wrap:wrap;align-items:center}
+header select,header input,header button{font:inherit;font-size:15px;padding:5px 8px;border:1px solid var(--line);border-radius:6px;
+ background:var(--card);color:var(--fg)}
+header button{cursor:pointer}header input{flex:1;min-width:120px;max-width:260px}
+#kinds{display:flex;flex-wrap:wrap;gap:4px 12px;padding:6px 12px;border-bottom:1px solid var(--line);font-size:13.5px;line-height:1.5}
+#kinds label{cursor:pointer;white-space:nowrap}#kinds .cnt{color:var(--mut)}
+#wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,42%);align-items:start}
+#text{overflow-wrap:break-word;padding:14px 22px 80px;max-width:760px;margin:0 auto;width:100%}
+#panel{position:sticky;top:96px;height:calc(100vh - 96px);overflow:auto;border-left:1px solid var(--line);padding:10px 14px 60px;
+ font-size:15px;line-height:1.65}
+h2{font-size:22px;margin:.4em 0 .6em}h3{font-size:17px;margin:1.3em 0 .3em;color:var(--acc)}h4{font-size:15.5px;margin:1em 0 .2em}
+#text p{margin:.35em 0}.r{color:var(--mut);font-size:14px;margin-top:-.2em}.q1{padding-left:1.5em}.q2{padding-left:3em}.q{padding-left:1.5em}
+.io1,.ili1{padding-left:1.2em}.io2,.ili2{padding-left:2.4em}.iq1{padding-left:1.5em}.iq2{padding-left:3em}
+.vn{font-size:.68em;color:var(--acc);font-weight:700;margin-right:.25em;cursor:pointer;vertical-align:.45em;line-height:0}
+.v{cursor:pointer;border-radius:3px}.v.sel{background:var(--sel)}
+.a.on{border-bottom:2px solid var(--acc);padding-bottom:1px}.a.on.hot{background:var(--mark)}
+.pt{display:none}.pt.on{display:inline;color:var(--acc);font-weight:700;font-size:.7em;vertical-align:.5em;line-height:0;padding:0 1px}
+#panel section{border-bottom:1px solid var(--line);padding:4px 0 8px}#panel section.sel>h4{color:var(--acc)}
+#panel h4{margin:.5em 0 .2em;cursor:pointer}
+.n{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--xr);border-radius:6px;padding:6px 10px;margin:6px 0}
+.n.hot{box-shadow:0 0 0 2px var(--acc)}.n .tag{font-size:11.5px;font-weight:700;letter-spacing:.02em;margin-right:6px}
+.n .anc{font-weight:700}.n .hid{display:block;font-size:12px;color:#b3261e}.n p{margin:.3em 0}.n h4{cursor:default}
+.n-study-note,.n-sidebar{border-left-color:var(--esv)}.n-study-note .tag,.n-sidebar .tag{color:var(--esv)}
+.n-NET-sn{border-left-color:var(--sn)}.n-NET-sn .tag{color:var(--sn)}.n-NET-tn{border-left-color:var(--tn)}.n-NET-tn .tag{color:var(--tn)}
+.n-NET-tc{border-left-color:var(--tc)}.n-NET-tc .tag{color:var(--tc)}.n-irv-f,.n-irv-x{border-left-color:var(--irv)}
+.fq{font-weight:700}.fs{display:block}.sc{font-variant:small-caps}.fig{display:inline-block;border:1px dashed var(--line);border-radius:6px;
+ padding:2px 8px;color:var(--mut);font-size:13px}
+.res{display:block;padding:6px 0;border-bottom:1px solid var(--line)}.res b{color:var(--acc)}mark{background:var(--mark);color:inherit}
+#nav2{display:flex;justify-content:space-between;margin-top:30px}.mut{color:var(--mut);font-size:13px}
+@media (max-width:860px){#wrap{display:block}#text{padding-bottom:50vh}
+ #panel{position:fixed;left:0;right:0;bottom:0;top:auto;height:42vh;background:var(--bg);border-left:0;border-top:2px solid var(--acc)}}
+@media print{header,#kinds,#draft{position:static}#panel{position:static;height:auto}#wrap{display:block}}
