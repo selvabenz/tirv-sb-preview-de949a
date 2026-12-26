@@ -4,17 +4,19 @@
 <meta name="robots" content="noindex, nofollow">
 <title>தமிழ் IRV ஆய்வு வேதாகமம்</title>
 <link rel="stylesheet" href="app.css">
-</head><body>
+</head><body class="marks">
 <div id="draft"></div>
-<header>
+<header id="bar">
  <select id="book" aria-label="புத்தகம்"></select>
  <select id="chap" aria-label="அதிகாரம்"></select>
  <button id="prev" aria-label="முந்தைய அதிகாரம்">←</button><button id="next" aria-label="அடுத்த அதிகாரம்">→</button>
  <input id="q" type="search" placeholder="இந்தப் புத்தகத்தில் தேடு" aria-label="தேடு">
+ <button id="vw" aria-expanded="false" aria-controls="menu">காட்சி</button>
 </header>
-<div id="kinds"></div>
-<div id="wrap"><main id="text"></main><aside id="panel"></aside></div>
-<p class="mut" id="foot" style="padding:0 22px 20px"></p>
+<div id="menu" class="hide"></div>
+<main id="stage"></main>
+<aside id="drawer" class="hide"></aside>
+<p id="foot"></p>
 <script src="app.js"></script>
 <script src="data/index.js"></script>
 <script>SB.start()</script>
